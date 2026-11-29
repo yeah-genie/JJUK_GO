@@ -8823,3 +8823,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-29T03:30:58,2974,2200,net_error,,TimeoutError
 2026-11-29T03:36:03,2974,2200,net_error,,TimeoutError
 2026-11-29T03:40:48,2974,2200,http_404,,
+2026-11-29T03:46:13,2169,2200,ok,,v2xSignalPhaseTimingFusionInformation
