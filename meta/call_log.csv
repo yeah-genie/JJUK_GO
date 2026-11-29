@@ -8908,3 +8908,5 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-29T10:42:45,1077,2200,net_error,,URLError
 2026-11-29T10:47:56,1077,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-11-29T10:53:07,2212,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-11-29T10:58:12,21283,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-11-29T11:03:05,21283,2200,http_404,,
