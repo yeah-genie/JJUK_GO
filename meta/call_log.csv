@@ -9000,3 +9000,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-29T18:30:45,2691,2200,net_error,,TimeoutError
 2026-11-29T18:35:49,2691,2200,net_error,,TimeoutError
 2026-11-29T18:40:34,2691,2200,http_404,,
+2026-11-29T18:45:57,21077,2200,ok,,v2xSignalPhaseTimingFusionInformation
