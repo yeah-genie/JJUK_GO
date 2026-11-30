@@ -9149,3 +9149,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-30T07:08:10,2974,2200,net_error,,TimeoutError
 2026-11-30T07:13:15,2974,2200,net_error,,TimeoutError
 2026-11-30T07:18:00,2974,2200,http_404,,
+2026-11-30T07:23:24,1748,2200,net_error,,TimeoutError
+2026-11-30T07:28:30,1748,2200,net_error,,TimeoutError
+2026-11-30T07:33:34,1748,2200,net_error,,TimeoutError
+2026-11-30T07:38:20,1748,2200,http_404,,
