@@ -9210,3 +9210,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-30T12:18:15,2691,2200,net_error,,TimeoutError
 2026-11-30T12:23:20,2691,2200,net_error,,TimeoutError
 2026-11-30T12:28:06,2691,2200,http_404,,
+2026-11-30T12:33:30,2015,2200,net_error,,TimeoutError
+2026-11-30T12:38:35,2015,2200,net_error,,TimeoutError
+2026-11-30T12:43:40,2015,2200,net_error,,TimeoutError
+2026-11-30T12:48:25,2015,2200,http_404,,
