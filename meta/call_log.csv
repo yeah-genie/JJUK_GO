@@ -9080,3 +9080,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-30T01:17:24,1537,2200,net_error,,TimeoutError
 2026-11-30T01:22:29,1537,2200,net_error,,TimeoutError
 2026-11-30T01:27:15,1537,2200,http_404,,
+2026-11-30T01:32:39,20785,2200,net_error,,TimeoutError
+2026-11-30T01:37:45,20785,2200,net_error,,TimeoutError
+2026-11-30T01:42:50,20785,2200,net_error,,TimeoutError
+2026-11-30T01:47:35,20785,2200,http_404,,
