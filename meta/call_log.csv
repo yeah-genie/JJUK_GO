@@ -9125,3 +9125,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-11-30T05:06:04,899,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-11-30T05:11:10,1619,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-11-30T05:16:17,1798,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-11-30T05:21:23,2691,2200,ok,,v2xSignalPhaseTimingFusionInformation
