@@ -9395,3 +9395,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-01T03:58:40,1992,2200,net_error,,TimeoutError
 2026-12-01T04:03:25,1992,2200,http_404,,
 2026-12-01T04:08:34,2217,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-01T04:13:40,21089,2200,ok,,v2xSignalPhaseTimingFusionInformation
