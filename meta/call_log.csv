@@ -9523,3 +9523,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-01T14:49:20,2975,2200,net_error,,TimeoutError
 2026-12-01T14:54:25,2975,2200,net_error,,TimeoutError
 2026-12-01T14:59:10,2975,2200,http_404,,
+2026-12-01T15:04:35,1282,2200,net_error,,TimeoutError
+2026-12-01T15:09:40,1282,2200,net_error,,TimeoutError
+2026-12-01T15:14:44,1282,2200,net_error,,TimeoutError
+2026-12-01T15:19:30,1282,2200,http_404,,
