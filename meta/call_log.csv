@@ -9540,3 +9540,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-01T16:15:31,2974,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-01T16:20:36,20239,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-01T16:25:43,2212,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-01T16:30:50,2251,2200,ok,,v2xSignalPhaseTimingFusionInformation
