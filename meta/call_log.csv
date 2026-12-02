@@ -9711,3 +9711,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T06:44:39,1958,2200,http_404,,
 2026-12-02T06:49:47,1619,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-02T06:55:05,3604,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-02T06:59:58,2691,2200,ok,,v2xSignalPhaseTimingFusionInformation
