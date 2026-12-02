@@ -9659,3 +9659,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T02:20:40,2974,2200,net_error,,TimeoutError
 2026-12-02T02:25:44,2974,2200,net_error,,TimeoutError
 2026-12-02T02:30:30,2974,2200,http_404,,
+2026-12-02T02:35:55,3357,2200,net_error,,TimeoutError
+2026-12-02T02:41:00,3357,2200,net_error,,TimeoutError
+2026-12-02T02:46:05,3357,2200,net_error,,TimeoutError
+2026-12-02T02:50:50,3357,2200,http_404,,
