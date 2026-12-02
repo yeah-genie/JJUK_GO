@@ -9828,3 +9828,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T16:39:25,3717,2200,http_404,,
 2026-12-02T16:44:41,4500,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-02T16:49:48,22003,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-02T16:54:52,2974,2200,ok,,v2xSignalPhaseTimingFusionInformation
