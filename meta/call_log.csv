@@ -9781,3 +9781,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T12:40:49,2974,2200,net_error,,TimeoutError
 2026-12-02T12:45:55,2974,2200,net_error,,TimeoutError
 2026-12-02T12:50:40,2974,2200,http_404,,
+2026-12-02T12:56:01,3379,2200,ok,,v2xSignalPhaseTimingFusionInformation
