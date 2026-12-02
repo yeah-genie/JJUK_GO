@@ -9678,3 +9678,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T03:57:14,3439,2200,net_error,,TimeoutError
 2026-12-02T04:02:01,3439,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-02T04:07:07,1537,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-02T04:12:13,4067,2200,ok,,v2xSignalPhaseTimingFusionInformation
