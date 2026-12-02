@@ -9751,3 +9751,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-02T10:08:02,2974,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-02T10:13:09,1132,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-02T10:18:15,2212,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-02T10:23:21,1749,2200,ok,,v2xSignalPhaseTimingFusionInformation
