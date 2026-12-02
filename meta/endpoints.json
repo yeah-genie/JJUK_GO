@@ -4,8 +4,8 @@
  "v2xSignalPhaseTimingFusionInformation": {
   "url": "https://t-data.seoul.go.kr/apig/apiman-gateway/tapi/v2xSignalPhaseTimingFusionInformation/1.0",
   "first_ok_utc": "2026-10-30T03:37:35Z",
-  "last_ok_utc": "2026-12-02T22:25:14Z",
-  "ok_calls": 2791,
+  "last_ok_utc": "2026-12-02T22:30:20Z",
+  "ok_calls": 2792,
   "fields": [
    "dataId",
    "eqmnId",
@@ -139,6 +139,7 @@
    "1086",
    "1089",
    "109",
+   "1091",
    "1092",
    "1109",
    "111",
@@ -166,8 +167,7 @@
    "1221",
    "1222",
    "1223",
-   "1224",
-   "1225"
+   "1224"
   ]
  },
  "last_errors_before_success": []
