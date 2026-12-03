@@ -9943,3 +9943,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-03T02:24:20,23039,2200,net_error,,TimeoutError
 2026-12-03T02:29:25,23039,2200,net_error,,TimeoutError
 2026-12-03T02:34:10,23039,2200,http_404,,
+2026-12-03T02:39:35,2975,2200,net_error,,TimeoutError
+2026-12-03T02:44:40,2975,2200,net_error,,TimeoutError
+2026-12-03T02:49:45,2975,2200,net_error,,TimeoutError
+2026-12-03T02:54:31,2975,2200,http_404,,
