@@ -10347,3 +10347,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-04T12:38:00,3011,2200,net_error,,TimeoutError
 2026-12-04T12:42:45,3011,2200,http_404,,
 2026-12-04T12:48:13,2242,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-04T12:52:59,1537,2200,ok,,v2xSignalPhaseTimingFusionInformation
