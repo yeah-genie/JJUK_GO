@@ -10669,3 +10669,4 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-05T15:54:30,1754,2200,http_404,,
 2026-12-05T15:59:39,1619,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-05T16:04:49,3460,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-05T16:09:50,2691,2200,ok,,v2xSignalPhaseTimingFusionInformation
