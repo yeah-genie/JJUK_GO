@@ -10765,3 +10765,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-06T00:02:51,2212,2200,net_error,,TimeoutError
 2026-12-06T00:07:55,2212,2200,net_error,,TimeoutError
 2026-12-06T00:12:41,2212,2200,http_404,,
+2026-12-06T00:18:05,23359,2200,net_error,,TimeoutError
+2026-12-06T00:23:11,23359,2200,net_error,,TimeoutError
+2026-12-06T00:28:15,23359,2200,net_error,,TimeoutError
+2026-12-06T00:33:01,23359,2200,http_404,,
