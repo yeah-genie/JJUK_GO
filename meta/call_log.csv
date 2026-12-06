@@ -10830,3 +10830,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-06T05:33:15,40685,2200,ok,,v2xSignalPhaseTimingFusionInformation
 2026-12-06T05:38:00,40685,2200,http_404,,
 2026-12-06T05:43:27,2217,2200,ok,,v2xSignalPhaseTimingFusionInformation
+2026-12-06T05:48:31,1793,2200,net_error,,TimeoutError
+2026-12-06T05:53:35,1793,2200,net_error,,TimeoutError
+2026-12-06T05:58:40,1793,2200,net_error,,TimeoutError
+2026-12-06T06:03:26,1793,2200,http_404,,
