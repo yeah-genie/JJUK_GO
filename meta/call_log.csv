@@ -11070,3 +11070,7 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-07T01:53:15,2175,2200,net_error,,TimeoutError
 2026-12-07T01:58:20,2175,2200,net_error,,TimeoutError
 2026-12-07T02:03:05,2175,2200,http_404,,
+2026-12-07T02:08:30,4500,2200,net_error,,TimeoutError
+2026-12-07T02:13:35,4500,2200,net_error,,TimeoutError
+2026-12-07T02:18:40,4500,2200,net_error,,TimeoutError
+2026-12-07T02:23:25,4500,2200,http_404,,
