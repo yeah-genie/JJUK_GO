@@ -13469,3 +13469,9 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-15T13:07:51,4741,2200,http_404,,
 2026-12-15T13:12:56,1619,2200,http_410,,
 2026-12-15T13:18:02,1619,2200,http_404,,
+2026-12-15T13:23:26,910,2200,net_error,,URLError
+2026-12-15T13:28:31,910,2200,net_error,,URLError
+2026-12-15T13:33:36,910,2200,net_error,,URLError
+2026-12-15T13:38:40,910,2200,net_error,,URLError
+2026-12-15T13:43:45,910,2200,net_error,,URLError
+2026-12-15T13:48:50,910,2200,net_error,,URLError
