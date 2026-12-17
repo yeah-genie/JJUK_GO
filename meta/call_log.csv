@@ -14043,3 +14043,5 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-17T13:46:00,520,2200,net_error,,URLError
 2026-12-17T13:51:05,520,2200,net_error,,URLError
 2026-12-17T13:56:10,520,2200,net_error,,URLError
+2026-12-17T14:00:56,1619,2200,http_410,,
+2026-12-17T14:06:02,1619,2200,http_404,,
