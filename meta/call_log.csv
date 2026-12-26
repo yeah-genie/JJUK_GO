@@ -16612,3 +16612,5 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-26T15:25:07,2975,2200,net_error,,URLError
 2026-12-26T15:30:12,2975,2200,net_error,,URLError
 2026-12-26T15:35:16,2975,2200,net_error,,URLError
+2026-12-26T15:40:03,811,2200,http_410,,
+2026-12-26T15:45:07,811,2200,http_404,,
