@@ -16728,3 +16728,9 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2026-12-27T01:14:46,2691,2200,net_error,,URLError
 2026-12-27T01:19:51,2691,2200,net_error,,URLError
 2026-12-27T01:24:56,2691,2200,net_error,,URLError
+2026-12-27T01:30:01,1671,2200,net_error,,URLError
+2026-12-27T01:35:07,1671,2200,net_error,,URLError
+2026-12-27T01:40:11,1671,2200,net_error,,URLError
+2026-12-27T01:45:16,1671,2200,net_error,,URLError
+2026-12-27T01:50:21,1671,2200,net_error,,URLError
+2026-12-27T01:55:26,1671,2200,net_error,,URLError
