@@ -18406,3 +18406,5 @@ utc,itst_id,rows,outcome,retry_after_s,extra
 2027-01-01T23:24:38,2709,2200,net_error,,URLError
 2027-01-01T23:29:42,2709,2200,net_error,,URLError
 2027-01-01T23:34:47,2709,2200,net_error,,URLError
+2027-01-01T23:39:32,3011,2200,http_410,,
+2027-01-01T23:44:37,3011,2200,http_404,,
